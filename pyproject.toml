@@ -1,0 +1,8 @@
+lint:
+    ruff check .
+format:
+    black .
+typecheck:
+    mypy .
+test:
+    pytest --cov=expense_tracker
